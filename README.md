@@ -1,1 +1,1 @@
-find largest of three number using shell screpting
+find largest of three number using shell scripting
